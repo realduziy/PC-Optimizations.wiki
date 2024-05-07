@@ -1,0 +1,92 @@
+General Optimizations:
+
+Create a restore point before you start doing the optimizations.
+
+![image](https://github.com/realduziy/performance/assets/106121537/83235f2c-07d5-4880-90c7-a30e93f10f42)
+
+After you have created your restore point, you should check for Windows updates.
+
+Power Plan: follow along in the video
+
+Startup Apps:
+
+Make sure to disable any programs that you do not use or that you do not want to open when you start your computer, as this can help a lot with start-up times with your PC. Also, a little side note: when you play games, close anything that doesn't need to be open. This can help if your on a lower-end PC, and any bit of a resource can help.
+
+More advanced, disabling start-up programs: don't do this if you don't know what you are doing; follow along with what I say in the video if you do decide to do this.
+
+https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
+
+Enable Game Mode This can sometimes make your fps a little higher, and sometimes it doesn't.  Normally, it will give you a few more fps; sometimes it can be more than just a few fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
+
+ChrisTitusTech Winutil
+
+https://github.com/ChrisTitusTech/winutil
+
+Clean temporary files (You can skip this if you want to but if you have low disk space or just want to clean files that are not needed anymore, then follow along in the video.)
+
+My clean.bat file:
+
+https://mega.nz/file/ULtEXLIC#UrPeTDPch__G3Szc79bE2lPhWHEEO-OTlwYqf2WXI4Y
+
+Bleach Bit:
+
+https://www.bleachbit.org/download
+
+Go to your search bar and type temp, then click on Delete Temporary Files and select everything but downloads if you don't want the stuff that is in your downloads folder to be deleted.
+
+Freshly install your GPU drivers.
+
+https://www.youtube.com/watch?v=FPqUeU09cf8
+
+Best Nvidia Settings:
+
+https://www.youtube.com/watch?v=mc0xk06RRTE
+
+Best AMD Settings:
+
+https://www.youtube.com/watch?v=HgBt9Y9aNk8
+
+Mouse Tweaks:
+
+Go to your mouse settings, additional mouse settings, and pointer options, disable enhanced pointer precision, and set your pointer speed to 6, as shown in the video. 
+
+If your mouse has drivers or software, go into them as shown in the video as an example, and make sure that your pooling rate is as high as it can go. This can make your aim in games feel way smoother, and if you don't like it, then just set it back to what it was before.
+
+Keyboard Tweaks:
+
+If your keyboard has software, then you can also make sure that it has the highest pooling rate, as this can help with input delay. Sometimes its a noticeable change, and sometimes it's not; it really just depends on your PC.
+
+Another thing you can do with your keyboard and mouse is, if it has RGB, disable them while playing games or set it to a static setting, not a setting where it is cycling through colors or the colors are moving.
+
+Now there might not be that big of a difference, but if your a hardcore gamer and you want as little delay as you can get, you may as well try this for yourself and see if it does something for you.
+
+Here's a video as proof that this does work: https://www.youtube.com/watch?v=Lm-nWruKi2M
+
+Sound Settings:
+
+Go to your sound settings and go to advanced for your speakers, and make sure there are the highest HZ's. In some cases, it can make your audio sound better, but sometimes you will not notice a difference. This also goes for your microphone. Also, go to enhancements for your speakers or headset and disable all enhancements. Some people say it can give you less input delay, but I'm not 100% sure on this. Feel free to do your own research on this.
+
+Internet tweaks:
+
+If you can use an Ethernet cable, do so; it can help fix lag spikes and overall high ping.
+
+Follow the Ethernet settings that I show in the video. 
+
+After all of that, you set your DNS, and to find the best DNS server that is near you, you use this program.
+
+https://www.grc.com/dns/benchmark.htm
+
+Then, make sure to flush your DNS by opening cmd and typing: 
+
+ipconfig /flushdns
+
+Restart your PC, and you should be all good.
+
+
+Side Note:
+
+If you have problems with your blue screen, crashes in games, or your PC just seems slower than it normally is, you can run this command in cmd, make sure it is in administrator mode, and then type: 
+
+DISM /Online /Cleanup-Image /CheckHealth and then SFC/Scannow
+
+If it says that it found a problem and has fixed it, make sure to restart your PC again.
