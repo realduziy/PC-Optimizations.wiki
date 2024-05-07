@@ -1,8 +1,8 @@
 General Optimizations:
 
-Create a restore point before you start doing the optimizations.
+Create a restore point before you start doing the optimizations. Tap on your windows key/search in your search bar, **restore point** Click on your main drive and click on create. Type a name for the restore point, then click create.
 
-![image](https://github.com/realduziy/performance/assets/106121537/83235f2c-07d5-4880-90c7-a30e93f10f42)
+![image](https://github.com/realduziy/performance/assets/106121537/d4846cd5-d92c-4f75-b94c-ea0737b9cb87)
 
 After you have created your restore point, you should check for Windows updates.
 
