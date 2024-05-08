@@ -114,8 +114,8 @@ Restart your PC, and you should be all good.
 
 Side Note:
 
-If you have problems with your blue screen, crashes in games, or your PC just seems slower than it normally is, you can run this command in cmd, make sure it is in administrator mode, and then type: 
-
-DISM /Online /Cleanup-Image /CheckHealth and then SFC/Scannow
+If you have problems with your blue screen, crashes in games, or your PC just seems slower than it normally is, you can run a corruption scan with the bat file that you downloaded before, go and navigate to it, and click on run as administrator, so the same thing you did for the temp cleaner bat.
 
 If it says that it found a problem and has fixed it, make sure to restart your PC again.
+
+If you have problems with your internet being slow or not working, I included a bat file that resets all of your network drivers, do the same that you did for the clean temporary files.
