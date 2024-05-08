@@ -22,7 +22,7 @@ Startup Apps:
 
 Make sure to disable any programs that you do not use or that you do not want to open when you start your computer, as this can help a lot with start-up times with your PC. Also, a little side note: when you play games, close anything that doesn't need to be open. This can help if your on a lower-end PC, and any bit of a resource can help.
 
-Go to your **task manager** by **typing in your search bar task manager**, click on it, then go to, **startup apps**, then disable anything that you don't want to start when your PC starts up, if accedentaly disable something that you wanted on, you can just go back and enable it the same way that you disabled it.
+Go to your **task manager** by **typing in your search bar task manager**, click on it, then go to, **startup apps**, then disable anything that you don't want to start when your PC starts up. If you already disabled something that you wanted on, you can just go back and enable it the same way that you disabled it.
 
 More advanced, disabling start-up programs: don't do this if you don't know what you are doing; if you do decide to do this then watch this,, video.
 
@@ -36,19 +36,27 @@ Go into your search bar and type **game mode settings**, and then enable it if i
 
 ![image](https://github.com/realduziy/performance/assets/106121537/0cc6a981-4902-4c8d-920e-aba9bea07b31)
 
-ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-click and run as administrator, then type this command, press enter and then click on these settings:
+ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-click and run as administrator, then type this command, press enter, and then click on these settings:
 
 `irm https://christitus.com/win | iex`
 
 Desktop:
 
+![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/282a8ef4-7ce7-4a8d-9945-de0b6a1d5de8)
+
 Laptop:
+
+![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/26f11c57-7d63-4024-a674-7051a0a4cdd7)
+
+Follow along in the screenshots its pretty self-explanatory. If your not sure if its done yet, click on the other window that opened; it should say Tweaks are done, as shown in the screenshot. Then close the powershell when it is finished.
+
+![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/5cc18dbe-25c7-46fd-96d2-ebd0b7d34459)
 
 [Link to the winutil project](https://github.com/ChrisTitusTech/winutil)
 
 Clean temporary files (You can skip this if you want to but if you have low disk space or just want to clean files that are not needed anymore, then follow along in the video.)
 
-Navigate to the **temp clean.bat file** that you downloaded at the start and run it as administrator. Press enter, then wait for it to finish. When it is finished, it will say it is done. You can press enter again or just close it.
+Navigate to the **temp clean.bat file** that you downloaded at the start and run it as an administrator. Press enter, then wait for it to finish. When it is finished, it will say it is done. You can press enter again or just close it.
 
 ![image](https://github.com/realduziy/performance/assets/106121537/46cdb90e-ffe9-43c0-a049-9fca114779b2)
 
@@ -100,7 +108,7 @@ Internet tweaks:
 
 If you can use an Ethernet cable, do so; it can help fix lag spikes and overall high ping.
 
-Follow the Ethernet settings as the screenshots say. The main thing to disable is anything with power-saving or green Ethernet if you are using ethernet.
+Follow the Ethernet settings, as the screenshots say. The main thing to disable is anything with power-saving or green Ethernet if you are using ethernet.
 
 After all of that, you set your DNS, and to find the best DNS server that is near you, you use this program.
 
@@ -114,7 +122,7 @@ For both, type in whatever you want your DNS to be, then click OK when done.
 
 ![image](https://github.com/realduziy/performance/assets/106121537/4c57cd9e-72d5-477a-b307-ae41a7ea92ae)
 
-If you are using Ethernet, click on configure, then do these settings:
+If you are using Ethernet, click on configure, then make these settings:
 
 ![image](https://github.com/realduziy/performance/assets/106121537/5ce28646-5d2a-4187-99cd-397e7915769b)
 
