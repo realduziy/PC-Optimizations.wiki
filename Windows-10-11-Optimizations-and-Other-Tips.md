@@ -32,7 +32,7 @@ Go into your search bar and type **game mode settings**, and then enable it if i
 
 ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-click and run as administrator, then type this command, press enter and then click on these settings:
 
-[Winutil](irm https://christitus.com/win | iex)
+`irm https://christitus.com/win | iex`
 
 Desktop:
 
