@@ -38,8 +38,6 @@ ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-clic
 
 Desktop:
 
-
-
 Laptop:
 
 Link to the project: https://github.com/ChrisTitusTech/winutil
@@ -70,7 +68,9 @@ https://www.youtube.com/watch?v=HgBt9Y9aNk8
 
 Mouse Tweaks:
 
-Go to your mouse settings, additional mouse settings, and pointer options, disable enhanced pointer precision, and set your pointer speed to 6, as shown in the video. 
+Type **Change the mouse pointer display or speed** into your search bar, go to **pointer options**, **disable enhanced pointer precision**, and **set your pointer speed to 6** as shown in the screenshot.
+
+![image](https://github.com/realduziy/performance/assets/106121537/266d02ac-3635-44ad-9678-8681bb835d78)
 
 If your mouse has drivers or software, go into them as shown in the video as an example, and make sure that your pooling rate is as high as it can go. This can make your aim in games feel way smoother, and if you don't like it, then just set it back to what it was before.
 
