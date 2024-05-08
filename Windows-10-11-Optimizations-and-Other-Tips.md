@@ -1,5 +1,7 @@
 We will be making a video to make this easier to follow along with!
 
+[duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/folder/tPcR0AQQ#UHvK1_zAn3B0HUi9_XQnXA)
+
 General Optimizations:
 
 Create a restore point before you start doing the optimizations. Tap on your windows key/search in your search bar, **restore point** Click on your main drive and click on Create. Type a name for the restore point, then click create.
@@ -24,7 +26,7 @@ More advanced, disabling start-up programs: don't do this if you don't know what
 
 https://www.youtube.com/watch?v=rLv40VBPbXs
 
-https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
+[Download for AutoRuns]( https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns)
 
 Enable Game Mode: This can sometimes make your fps a little higher, and sometimes it doesn't. Normally, it will give you a few more fps; sometimes it can be more than just a few fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
 
@@ -40,17 +42,19 @@ Desktop:
 
 Laptop:
 
-Link to the project: https://github.com/ChrisTitusTech/winutil
+[Link to the winutil project](https://github.com/ChrisTitusTech/winutil)
 
 Clean temporary files (You can skip this if you want to but if you have low disk space or just want to clean files that are not needed anymore, then follow along in the video.)
 
-My clean.bat file:
+Navigate to the **temp clean.bat file** that you downloaded at the start and run it as administrator. Press enter, then wait for it to finish. When it is finished, it will say it is done. You can press enter again or just close it.
 
-https://mega.nz/file/ULtEXLIC#UrPeTDPch__G3Szc79bE2lPhWHEEO-OTlwYqf2WXI4Y
+![image](https://github.com/realduziy/performance/assets/106121537/46cdb90e-ffe9-43c0-a049-9fca114779b2)
 
-Bleach Bit:
+Bleach Bit: Download it like you do with any other program, open it, and then click on anything that says **Cache **and nothing else!
 
-https://www.bleachbit.org/download
+![image](https://github.com/realduziy/performance/assets/106121537/721264ee-a963-409c-a0f6-9cc71a87fff3)
+
+[Download for BleachBit](https://www.bleachbit.org/download)
 
 Go to your search bar and type temp, then click on Delete Temporary Files and select everything but downloads if you don't want the stuff that is in your downloads folder to be deleted.
 
