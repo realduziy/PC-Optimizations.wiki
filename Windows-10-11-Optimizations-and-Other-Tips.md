@@ -16,15 +16,29 @@ Startup Apps:
 
 Make sure to disable any programs that you do not use or that you do not want to open when you start your computer, as this can help a lot with start-up times with your PC. Also, a little side note: when you play games, close anything that doesn't need to be open. This can help if your on a lower-end PC, and any bit of a resource can help.
 
-More advanced, disabling start-up programs: don't do this if you don't know what you are doing; follow along with what I say in the video if you do decide to do this.
+Go to your **task manager** by **typing in your search bar task manager**, click on it, then go to, **startup apps**, then disable anything that you don't want to start when your PC starts up, if accedentaly disable something that you wanted on, you can just go back and enable it the same way that you disabled it.
+
+More advanced, disabling start-up programs: don't do this if you don't know what you are doing; if you do decide to do this then watch this,, video.
+
+https://www.youtube.com/watch?v=rLv40VBPbXs
 
 https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
 
-Enable Game Mode This can sometimes make your fps a little higher, and sometimes it doesn't.  Normally, it will give you a few more fps; sometimes it can be more than just a few fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
+Enable Game Mode: This can sometimes make your fps a little higher, and sometimes it doesn't. Normally, it will give you a few more fps; sometimes it can be more than just a few fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
 
-ChrisTitusTech Winutil
+Go into your search bar and type **game mode settings**, and then enable it if it was off.
 
-https://github.com/ChrisTitusTech/winutil
+![image](https://github.com/realduziy/performance/assets/106121537/0cc6a981-4902-4c8d-920e-aba9bea07b31)
+
+ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-click and run as administrator, then type this command, press enter and then click on these settings:
+
+[Winutil](irm https://christitus.com/win | iex)
+
+Desktop:
+
+Laptop:
+
+Link to the project: https://github.com/ChrisTitusTech/winutil
 
 Clean temporary files (You can skip this if you want to but if you have low disk space or just want to clean files that are not needed anymore, then follow along in the video.)
 
