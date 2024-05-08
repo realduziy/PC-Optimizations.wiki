@@ -92,7 +92,9 @@ Here's a video as proof that this does work: https://www.youtube.com/watch?v=Lm-
 
 Sound Settings:
 
-Go to your sound settings and go to advanced for your speakers, and make sure there are the highest HZ's. In some cases, it can make your audio sound better, but sometimes you will not notice a difference. This also goes for your microphone. Also, go to enhancements for your speakers or headset and disable all enhancements. Some people say it can give you less input delay, but I'm not 100% sure on this. Feel free to do your own research on this.
+Type in your search bar **Change System Sounds**, go to **advanced** for whatever your default speaker is, whether that be your headphones or your destop speakers, and make sure there are **48000 hz**. In some cases, it can make your audio sound better, but sometimes you will not notice a difference. This also goes for your microphone. Also, go to enhancements for your speakers or headset and disable all enhancements. Some people say it can give you less input delay, but I'm not 100% sure on this. Feel free to do your own research on this.
+
+![image](https://github.com/realduziy/performance/assets/106121537/4f8e145f-73fc-460c-b9e0-8a80617f9815)
 
 Internet tweaks:
 
@@ -109,7 +111,6 @@ Then, make sure to flush your DNS by opening cmd and typing:
 ipconfig /flushdns
 
 Restart your PC, and you should be all good.
-
 
 Side Note:
 
