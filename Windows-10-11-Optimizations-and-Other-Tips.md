@@ -1,5 +1,7 @@
 We will be making a video to make this easier to follow along with!
 
+Make sure you download this, as you will need it later.
+
 [duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/folder/tPcR0AQQ#UHvK1_zAn3B0HUi9_XQnXA)
 
 General Optimizations:
