@@ -134,7 +134,7 @@ https://www.youtube.com/watch?v=r4tMBS3Wy8A
 
 Then, make sure to flush your DNS by opening cmd and typing: 
 
-ipconfig /flushdns
+`ipconfig /flushdns`
 
 Restart your PC, and you should be all good.
 
