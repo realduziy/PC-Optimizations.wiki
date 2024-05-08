@@ -100,11 +100,29 @@ Internet tweaks:
 
 If you can use an Ethernet cable, do so; it can help fix lag spikes and overall high ping.
 
-Follow the Ethernet settings that I show in the video. 
+Follow the Ethernet settings as the screenshots say. The main thing to disable is anything with power-saving or green Ethernet if you are using ethernet.
 
 After all of that, you set your DNS, and to find the best DNS server that is near you, you use this program.
 
-https://www.grc.com/dns/benchmark.htm
+[DNS Benchmark Download](https://www.grc.com/dns/benchmark.htm)
+
+Go to your search bar and type in **control panel**, then click on **network and internet**, then click on your internet, weather it be **Ethernet or WiFi**, click on **properties**, then click on **internet protocol version 4**:
+
+For wifi, just change your DNS via what ever DNS you found that was best for you via the DNS Benchmark.
+
+For both, type in whatever you want your DNS to be, then click OK when done.
+
+![image](https://github.com/realduziy/performance/assets/106121537/4c57cd9e-72d5-477a-b307-ae41a7ea92ae)
+
+If you are using Ethernet, click on configure, then do these settings:
+
+![image](https://github.com/realduziy/performance/assets/106121537/5ce28646-5d2a-4187-99cd-397e7915769b)
+
+Disable these settings if you have them: Advanced EEE, ARP Offload, Energy-Efficient Ethernet, Flow Control, Gigabit Lite, Green Ethernet, Power Saveing Mode. (These are the main things you should be disabling.)
+
+If you want more settings or a more in-depth video, you can watch this:
+
+https://www.youtube.com/watch?v=r4tMBS3Wy8A
 
 Then, make sure to flush your DNS by opening cmd and typing: 
 
@@ -118,4 +136,4 @@ If you have problems with your blue screen, crashes in games, or your PC just se
 
 If it says that it found a problem and has fixed it, make sure to restart your PC again.
 
-If you have problems with your internet being slow or not working, I included a bat file that resets all of your network drivers, do the same that you did for the clean temporary files.
+If you have problems with your internet being slow or not working, I included a bat file that resets all of your network drivers. Do the same as you did for the clean temp files.
