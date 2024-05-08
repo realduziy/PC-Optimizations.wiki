@@ -1,12 +1,16 @@
 General Optimizations:
 
-Create a restore point before you start doing the optimizations. Tap on your windows key/search in your search bar, **restore point** Click on your main drive and click on create. Type a name for the restore point, then click create.
+Create a restore point before you start doing the optimizations. Tap on your windows key/search in your search bar, **restore point** Click on your main drive and click on Create. Type a name for the restore point, then click create.
 
 ![image](https://github.com/realduziy/performance/assets/106121537/d4846cd5-d92c-4f75-b94c-ea0737b9cb87)
 
-After you have created your restore point, you should check for Windows updates.
+After you have created your restore point, you should check for Windows updates. Type in your search bar **settings**, **click on settings**, **click on Windows Update**, then **click Check for Updates**. **If prompted to update something, click on it. If it asks you to restart your PC, then do so.**
 
-Power Plan: follow along in the video
+![image](https://github.com/realduziy/performance/assets/106121537/39bc8f3d-e122-4f91-9d21-4871fa2d0ce0)
+
+Power Plan: Go to your search bar again and type **edit power plan** If you are on a desktop PC, then click on high performance; if you are on a laptop, we recommend that you do this but keep it on **balanced**, as this can degrade your laptop battery life.
+
+![image](https://github.com/realduziy/performance/assets/106121537/41d5b6ce-77bb-416e-b909-bccf338b42a3)
 
 Startup Apps:
 
