@@ -1,3 +1,5 @@
+We will be making a video to make this easier to follow along with!
+
 General Optimizations:
 
 Create a restore point before you start doing the optimizations. Tap on your windows key/search in your search bar, **restore point** Click on your main drive and click on Create. Type a name for the restore point, then click create.
@@ -35,6 +37,8 @@ ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-clic
 `irm https://christitus.com/win | iex`
 
 Desktop:
+
+
 
 Laptop:
 
