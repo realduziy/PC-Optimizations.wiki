@@ -2,7 +2,13 @@ We will be making a video to make this easier to follow along with!
 
 Make sure you download this, as you will need it later.
 
-[duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/folder/tPcR0AQQ#UHvK1_zAn3B0HUi9_XQnXA)
+[duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/folder/VCEWxQRL#94ORiOiUdipVugSgIma8sA)
+
+If any of the links that are provided end up not working, please contact us via discord.
+
+We also have a public discord for PC optimizations and tweaks, as well as some other stuff. Feel free to join and ask any questions you may have in there.
+
+[Invite to the discord](https://dsc.gg/tweak-tips)
 
 General Optimizations:
 
