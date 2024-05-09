@@ -108,17 +108,13 @@ Internet tweaks:
 
 If you can use an Ethernet cable, do so; it can help fix lag spikes and overall high ping.
 
-Follow the Ethernet settings, as the screenshots say. The main thing to disable is anything with power-saving or green Ethernet if you are using ethernet.
+Go to your search bar and type in **control panel**, then click on **network and internet**, then click on your internet, whether it be **Ethernet or WiFi**, click on **properties**, then click on **internet protocol version 4**:
 
-After all of that, you set your DNS, and to find the best DNS server that is near you, you use this program.
+Set your DNS, and to find the best DNS server that is near you, you use this program.
 
 [DNS Benchmark Download](https://www.grc.com/dns/benchmark.htm)
 
-Go to your search bar and type in **control panel**, then click on **network and internet**, then click on your internet, weather it be **Ethernet or WiFi**, click on **properties**, then click on **internet protocol version 4**:
-
-For wifi, just change your DNS via what ever DNS you found that was best for you via the DNS Benchmark.
-
-For both, type in whatever you want your DNS to be, then click OK when done.
+For wifi, just change your DNS via whatever DNS you found that was best for you via the DNS Benchmark; this also goes for Ethernet.
 
 ![image](https://github.com/realduziy/performance/assets/106121537/4c57cd9e-72d5-477a-b307-ae41a7ea92ae)
 
@@ -126,11 +122,17 @@ If you are using Ethernet, click on configure, then make these settings:
 
 ![image](https://github.com/realduziy/performance/assets/106121537/5ce28646-5d2a-4187-99cd-397e7915769b)
 
-Disable these settings if you have them: Advanced EEE, ARP Offload, Energy-Efficient Ethernet, Flow Control, Gigabit Lite, Green Ethernet, Power Saveing Mode. (These are the main things you should be disabling.)
+Disable these settings if you have them: Advanced EEE, ARP Offload, Energy-Efficient Ethernet, Flow Control, Gigabit Lite, Green Ethernet, and Power Saving Mode. (These are the main things you should be disabling.)
 
-If you want more settings or a more in-depth video, you can watch this:
+If you can change the Interrupt Moderation Rate, it should be on Medium. If you have a setting that just says Interrupt Moderation, then set it to Enabled.
+
+The Power Management tab in your properties should be unchecked.
+
+Here are the videos that the settings come from:
 
 https://www.youtube.com/watch?v=r4tMBS3Wy8A
+
+https://www.youtube.com/watch?v=p-gXanyB69o
 
 Then, make sure to flush your DNS by opening cmd and typing: 
 
