@@ -138,7 +138,7 @@ Here are the videos that the settings come from:
 
 https://www.youtube.com/watch?v=r4tMBS3Wy8A
 
-https://www.youtube.com/watch?v=p-gXanyB69o
+https://www.youtube.com/watch?v=r4tMBS3Wy8A
 
 Then, make sure to flush your DNS by opening cmd and typing: 
 
