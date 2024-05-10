@@ -136,7 +136,7 @@ The Power Management tab in your properties should be unchecked.
 
 Here are the videos that the settings come from:
 
-https://www.youtube.com/watch?v=r4tMBS3Wy8A
+https://www.youtube.com/watch?v=5meb0lrkssA
 
 https://www.youtube.com/watch?v=r4tMBS3Wy8A
 
