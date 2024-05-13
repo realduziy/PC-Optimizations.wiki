@@ -1,4 +1,6 @@
-We will be making a video to make this easier to follow along with!
+Here is a video to make this easier to follow along with!
+
+[Video Link](https://www.youtube.com/watch?v=0Zr_F3GgjYY&t)
 
 Make sure you download this, as you will need it later.
 
