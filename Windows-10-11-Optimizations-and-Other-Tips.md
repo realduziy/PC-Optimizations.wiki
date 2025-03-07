@@ -4,7 +4,7 @@ Here is a video to make this easier to follow along with!
 
 Make sure you download this, as you will need it later.
 
-[duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/folder/VCEWxQRL#94ORiOiUdipVugSgIma8sA)
+[duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/file/laEgCDCJ#Uja81jKpUNRK3hpwOGdxzm4rjSkgsQ2S3v2iKDzvKTU)
 
 If any of the links that are provided end up not working, please contact us via discord.
 
