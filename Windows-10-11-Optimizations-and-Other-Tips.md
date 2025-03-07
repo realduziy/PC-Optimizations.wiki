@@ -70,8 +70,6 @@ Clean temporary files (You can skip this if you want to but if you have low disk
 
 Navigate to the **Windows fixes. bat file** that you downloaded at the start, and if you don't run it as an administrator right away, it will try to elevate it automatically, so click on the prompt that says yes or no, and you will be clicking on **Yes**. Press 1 on your keyboard, then press enter. When it is done, it should tell you how much it cleaned. Then you can click enter again to go back to the main page, or you can just exit out of it.
 
-![image](https://github.com/realduziy/performance/assets/106121537/46cdb90e-ffe9-43c0-a049-9fca114779b2)
-
 Bleach Bit: Download it like you do with any other program, open it, and then click on anything that says **Cache **and nothing else! 
 **I would suggest not to do Discord Cache, as it can delete your favorite gifs!**
 
