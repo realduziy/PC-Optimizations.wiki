@@ -30,15 +30,15 @@ Startup Apps:
 
 Make sure to disable any programs that you do not use or that you do not want to open when you start your computer, as this can help a lot with start-up times with your PC. Also, a little side note: when you play games, close anything that doesn't need to be open. This can help if your on a lower-end PC, and any bit of a resource can help.
 
-Go to your **task manager** by **typing in your search bar task manager**, click on it, then go to, **startup apps**, then disable anything that you don't want to start when your PC starts up. If you already disabled something that you wanted on, you can just go back and enable it the same way that you disabled it.
+Go to your **task manager** by **typing in your search bar task manager**, click on it, then go to **startup apps**, then disable anything that you don't want to start when your PC starts up. Right-click on anything that you dont want to startup, then click on **disable**. If you already disabled something that you wanted on, you can just go back and enable it the same way that you disabled it.
 
-More advanced, disabling start-up programs: don't do this if you don't know what you are doing; if you do decide to do this then watch this,, video.
+More advanced, disabling start-up programs: don't do this if you don't know what you are doing; if you do decide to do this, then watch this video.
 
 https://www.youtube.com/watch?v=rLv40VBPbXs
 
 [Download for AutoRuns]( https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns)
 
-Enable Game Mode: This can sometimes make your fps a little higher, and sometimes it doesn't. Normally, it will give you a few more fps; sometimes it can be more than just a few fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
+Enable Game Mode: This can sometimes make your fps a little higher, and sometimes it doesn't. Normally, it will give you a few more fps; sometimes it can be more than just a few more fps. It really does depend on your PC, so experiment with this. (If you don't really notice a difference, then you may as well keep it on.) 
 
 Go into your search bar and type **game mode settings**, and then enable it if it was off.
 
