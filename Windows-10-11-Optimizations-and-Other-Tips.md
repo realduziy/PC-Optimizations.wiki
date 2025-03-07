@@ -48,13 +48,9 @@ ChrisTitusTech Winutil: Go into your search bar and type, PowerShell, right-clic
 
 `irm https://christitus.com/win | iex`
 
-Desktop:
+Make sure that you click on Standard, then make sure that all of the things are checked that I have checked as I checked a few more things!
 
-![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/282a8ef4-7ce7-4a8d-9945-de0b6a1d5de8)
-
-Laptop:
-
-![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/26f11c57-7d63-4024-a674-7051a0a4cdd7)
+![image](https://github.com/user-attachments/assets/697c37fa-2f7f-4d6f-ac5a-d157d21c0d76)
 
 Follow along in the screenshots its pretty self-explanatory. If your not sure if its done yet, click on the other window that opened; it should say Tweaks are done, as shown in the screenshot. Then close the powershell when it is finished.
 
