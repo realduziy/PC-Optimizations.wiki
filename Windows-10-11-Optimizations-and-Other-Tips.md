@@ -14,6 +14,10 @@ Create a restore point before you start doing the optimizations. Tap on your win
 
 ![image](https://github.com/realduziy/performance/assets/106121537/d4846cd5-d92c-4f75-b94c-ea0737b9cb87)
 
+If something goes wrong and your having problems with your PC bluescreening or being slower after doing these optimizations, then you can revert it with the restore point. Here is a video that you can watch that shows you how to run the restore point.
+
+[Video](https://www.youtube.com/watch?v=Nm2EjpsOXms)
+
 After you have created your restore point, you should check for Windows updates. Type in your search bar **settings**, **click on settings**, **click on Windows Update**, then **click Check for Updates**. **If prompted to update something, click on it. If it asks you to restart your PC, then do so.**
 
 ![image](https://github.com/realduziy/performance/assets/106121537/39bc8f3d-e122-4f91-9d21-4871fa2d0ce0)
