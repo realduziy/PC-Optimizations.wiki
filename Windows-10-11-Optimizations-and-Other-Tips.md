@@ -56,15 +56,24 @@ Follow along in the screenshots its pretty self-explanatory. If your not sure if
 
 ![image](https://github.com/realduziy/PC-Optimizations/assets/106121537/5cc18dbe-25c7-46fd-96d2-ebd0b7d34459)
 
+Then click on the Run OO Shutup 10 button by scrolling down a bit on the **Tweaks Tab**! Then follow the next screenshots as to what to click on! 
+**Make sure to only do what is shown in the screenshots NOTHING ELSE!!!!**
+
+![image](https://github.com/user-attachments/assets/a4d3e77b-3da5-4481-9a80-9d2d6876697a)
+![image](https://github.com/user-attachments/assets/f775a654-0c8d-478a-a04c-7f22b3349e6e)
+
+Then click on Actions, then click on Apply only recremended settings! If it askes to make another restore point click yes! Then when it is done you can close it, if it say to restart you pc you can wait until the end as were not done yet, if you want to restart your pc now you can.
+
 [Link to the winutil project](https://github.com/ChrisTitusTech/winutil)
 
 Clean temporary files (You can skip this if you want to but if you have low disk space or just want to clean files that are not needed anymore, then follow along in the video.)
 
-Navigate to the **temp clean.bat file** that you downloaded at the start and run it as an administrator. Press enter, then wait for it to finish. When it is finished, it will say it is done. You can press enter again or just close it.
+Navigate to the **Windows fixes. bat file** that you downloaded at the start, and if you don't run it as an administrator right away, it will try to elevate it automatically, so click on the prompt that says yes or no, and you will be clicking on **Yes**. Press 1 on your keyboard, then press enter. When it is done, it should tell you how much it cleaned. Then you can click enter again to go back to the main page, or you can just exit out of it.
 
 ![image](https://github.com/realduziy/performance/assets/106121537/46cdb90e-ffe9-43c0-a049-9fca114779b2)
 
-Bleach Bit: Download it like you do with any other program, open it, and then click on anything that says **Cache **and nothing else!
+Bleach Bit: Download it like you do with any other program, open it, and then click on anything that says **Cache **and nothing else! 
+**I would suggest not to do Discord Cache, as it can delete your favorite gifs!**
 
 ![image](https://github.com/realduziy/performance/assets/106121537/721264ee-a963-409c-a0f6-9cc71a87fff3)
 
