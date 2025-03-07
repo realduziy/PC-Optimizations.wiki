@@ -6,11 +6,7 @@ Make sure you download this, as you will need it later.
 
 [duziys Fixes/Temp Cleaner/Log Cleaner bat files](https://mega.nz/file/laEgCDCJ#Uja81jKpUNRK3hpwOGdxzm4rjSkgsQ2S3v2iKDzvKTU)
 
-If any of the links that are provided end up not working, please contact us via discord.
-
-We also have a public discord for PC optimizations and tweaks, as well as some other stuff. Feel free to join and ask any questions you may have in there.
-
-[Invite to the discord](https://dsc.gg/tweak-tips)
+If any of the links that are provided end up not working, please contact me via discord @ duziy
 
 General Optimizations:
 
